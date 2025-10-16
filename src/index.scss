@@ -1,0 +1,47 @@
+.clock {
+  width: 3rem;
+  height: 3rem;
+  border: 3px solid #aaa;
+  border-radius: 50%;
+  position: relative;
+  transition: .250s linear;
+
+  &__arrow {
+    height: 4px;
+    width: 50%;
+    background-color: yellow;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: center left;
+    transition: .6s;
+  }
+}
+
+.digit {
+  display: grid;
+  grid-template: repeat(6, 1fr) / repeat(4, 1fr);
+  width: fit-content;
+}
+
+.matrix {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  & > *:nth-child(2n) {
+    margin-right: 1rem;
+  }
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
